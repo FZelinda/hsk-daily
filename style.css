@@ -69,3 +69,9 @@ header{padding:10px 0}.nav{gap:2px 12px}.brand{font-size:1.1rem;gap:5px}.brand i
 .toc strong{display:none}.contact{padding:18px}footer{margin-top:26px}
 }
 @media print{header,footer,.toc,.scene,.skip{display:none}.document,.hero{display:block}body{background:white}}
+
+.locale{max-width:100%;margin-left:auto}
+.locale summary{cursor:pointer;border:1px solid var(--line);border-radius:18px;font-size:.95rem;font-weight:650;color:var(--mint);padding:9px 15px;width:fit-content;margin-left:auto}
+.locale[open]{width:100%}
+.locale .lang{margin-top:10px;justify-content:flex-start}
+@media(max-width:700px){.locale{order:1}.locale[open]{order:3}.locale[open] summary{margin-left:0}header:has(.locale) .nav{order:2}}
