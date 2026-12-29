@@ -75,3 +75,108 @@ header{padding:10px 0}.nav{gap:2px 12px}.brand{font-size:1.1rem;gap:5px}.brand i
 .locale[open]{width:100%}
 .locale .lang{margin-top:10px;justify-content:flex-start}
 @media(max-width:700px){.locale{order:1}.locale[open]{order:3}.locale[open] summary{margin-left:0}header:has(.locale) .nav{order:2}}
+
+/* Localized home links */
+.secondary{padding:11px 16px;border-radius:16px;border:1px solid var(--mint);text-decoration:none}
+.guides,.download{
+  margin-top:42px;padding:clamp(20px,4vw,36px);
+  background:#e6f0e9;border-radius:22px
+}
+.guides{display:grid;grid-template-columns:1fr 1.25fr 1.25fr;gap:24px}
+.guides a{flex-direction:column;align-items:start;border-left:1px solid #b7cec3;padding-left:24px}
+.guides span{color:#395452;font-weight:500}
+.guides a:hover,.pairs a:hover,.directory a:hover{text-decoration:underline}
+
+/* Study pages */
+.study :is(header,main,footer){max-width:930px}
+.study header .action{padding:10px 18px}
+.study .nav{margin-left:auto}
+.study footer{gap:12px}
+.study footer p{max-width:none}
+.study footer p a{display:inline;min-height:0}
+.download{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.download h2{font-size:1.45rem}
+.download .action{flex-shrink:0}
+.back,.section-title{display:flex;justify-content:space-between;align-items:center;gap:4px 16px;flex-wrap:wrap}
+.back{margin:22px 0}
+.back a,.section-title a{font-size:1rem}
+.back a{display:block;line-height:44px}
+.jump{gap:6px 12px;margin-bottom:44px}
+.jump a{justify-content:center;min-width:44px;padding-inline:14px;border:1px solid #b1c7bb;border-radius:12px}
+.jump a:hover{background:#e6f0e9}
+.collection{margin-bottom:44px}
+.pairs{display:grid;grid-template-columns:repeat(3,1fr);margin-top:12px;border-top:2px solid var(--mint)}
+.pairs a,.directory a{
+  padding:14px 10px;text-decoration:none;border-bottom:1px solid var(--line);display:flex
+}
+.pairs a:hover,.directory a:hover{background:#e6f0e9}
+.pairs a{flex-direction:column}
+.pairs b,.directory b{font-size:1.35rem;font-weight:720}
+.pairs span,.directory span{font-size:1rem;color:#395452;font-weight:450}
+.directory{display:block;border-top:2px solid var(--mint);margin-bottom:32px}
+.directory a{display:grid;gap:10px;grid-template-columns:1fr 2fr auto;align-items:center}
+.directory span[lang]{font-size:1.15rem}
+
+/* Word-pair lesson */
+.lesson{max-width:760px;margin-inline:auto}
+.lesson h1{text-align:center;font-size:clamp(2rem,5vw,3.3rem);letter-spacing:normal}
+.lesson small{color:var(--mint);font-size:.55em;vertical-align:middle}
+.contrast{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0 34px}
+.contrast div{display:flex;flex-direction:column;align-items:center;padding:22px 12px;background:#dceddf;border-radius:22px;text-align:center}
+.contrast div+div{background:#ffedc8}
+.contrast strong{font-size:clamp(2.2rem,6vw,3.5rem);line-height:1.35}
+.contrast b{font-size:1.25rem}
+.explanation p,.quiz p[lang]{font-size:1.18rem}
+.explanation details{margin-top:6px}
+.explanation details p{font-size:1rem}
+.quiz{margin:36px 0}
+.quiz ol{padding-left:26px;margin-bottom:0}
+.quiz li{margin-top:20px;padding-left:8px}
+.quiz li::marker{font-weight:700;color:var(--mint)}
+.quiz summary{padding:10px 0;font-size:1rem}
+.quiz mark{background:#ffdf90;color:inherit;padding:2px;border-radius:4px}
+.gap{color:var(--mint)}
+
+/* Vocabulary ranges use native disclosure controls. */
+.batch summary{font-size:1.15rem;padding:18px 0}
+.batch summary b{display:inline-block;min-width:8em;font-variant-numeric:tabular-nums}
+.batch[open] summary{border-top:2px solid var(--mint)}
+.batch a{display:inline-flex;min-height:44px;align-items:center}
+.sample{padding:16px 20px;background:#e6f0e9;border-radius:14px;margin-bottom:12px}
+.sample p{margin:0;padding:0;max-width:100%}
+.sample p[lang]{font-size:1.25rem;color:var(--ink)}
+.batch table{width:100%;border-collapse:collapse;table-layout:fixed;text-align:left}
+.batch th,.batch td{border-bottom:1px solid var(--line);padding:10px 8px;line-height:1.4}
+.batch th:first-child{width:22%}
+.batch th:nth-child(2){width:28%}
+.batch thead th{background:var(--paper);position:sticky;top:0;color:var(--mint);font-size:.95rem}
+.batch tbody th{font-size:1.2rem}
+.batch tbody tr:hover{background:#eef1e8}
+@media(max-width:700px){
+  .guides{grid-template-columns:1fr;gap:14px}
+  .guides a{border-left:0;border-top:1px solid #b7cec3;padding:12px 0 0}
+  .download{align-items:start;flex-direction:column;gap:16px}
+  .study .nav{order:3;width:100%;justify-content:space-between}
+  .study header{padding-bottom:0}
+  .study header .action{font-size:.95rem;padding:10px 14px}
+  .study .back{margin:12px 0 18px}
+  .back a,.jump a{font-size:.94rem}
+  .jump{margin-bottom:28px;gap:6px}
+  .jump strong{width:100%}
+  .jump a{padding-inline:9px}
+  .collection{margin-bottom:30px}
+  .pairs{grid-template-columns:repeat(2,1fr)}
+  .pairs a,.directory a{padding:12px 4px}
+  .pairs b,.directory b{font-size:1.1rem}
+  .pairs span,.directory span,.directory span[lang]{font-size:.93rem}
+  .directory a{grid-template-columns:1fr 1.2fr auto;gap:5px}
+  .contrast{gap:8px;margin:18px 0 28px}
+  .contrast div{padding:16px 8px}
+  .contrast b{font-size:1.1rem}
+  .explanation p{font-size:1.07rem}
+  .batch summary{font-size:1rem}
+  .batch summary b{min-width:6.8em}
+  .batch table{font-size:.94rem}
+  .batch th,.batch td{padding:9px 4px;vertical-align:top}
+  .batch tbody th{font-size:1.08rem}
+}

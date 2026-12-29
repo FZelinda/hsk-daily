@@ -1,0 +1,47 @@
+WordMinute 中文 HSK 3.0 词汇练习
+2026-12-12 · 11,000 个主词表义项，含同形异读或异义项。按 1、2、3、4、5、6、7–9 级排列。例句为独立编写的学习材料，不代表考试真题或官方背书。日语词义含机器生成与编校内容，未经过逐条母语教师审核。日语例句译文仅覆盖 1、2 级全部 500 条，3 级及以上请参照英文。
+
+HSK 3.0 word data: hsk3-vocabulary by Yujay, version 2026.11.7, CC BY 4.0.
+https://hanzidrill.com/open-data
+https://github.com/itsyujay/hsk3-vocabulary/tree/v2026.11.7
+https://creativecommons.org/licenses/by/4.0/
+Headwords, levels and readings are based on the 2025 HSK syllabus by the Center for Language Education and Cooperation: https://www.chinesetest.cn/syllabus
+Definitions, examples, translations and cloze items by Yujay. WordMinute selected fields, removed headword hints, edited some glosses, realigned translations and added original Japanese study notes. This package does not contain upstream audio, official exams or the syllabus PDF.
+
+Additional Japanese glosses: zh-ja-dict by inakaegg (schema 3, commit 1c0898aa2519e333250bcdbdf90b18f3ebdfa26e), CC BY-SA 4.0.
+https://github.com/inakaegg/zh-ja-dict/tree/1c0898aa2519e333250bcdbdf90b18f3ebdfa26e
+Based on CC-CEDICT, a Chinese-English dictionary published by MDBG (CC BY-SA 4.0).
+https://www.mdbg.net/chinese/dictionary?page=cc-cedict
+The source repository also credits JMdict, property of the Electronic Dictionary Research and Development Group (EDRDG), on the opposite ja→zh side. This pack uses only zh→ja. WordMinute filtered and matched entries by spelling, reading and senses, shortened and corrected glosses. No endorsement is implied.
+
+This adapted Chinese data file (zh.json) is shared under Creative Commons Attribution-ShareAlike 4.0 International. You may copy, adapt and redistribute it, including commercially, with attribution, change notices and this same license for adaptations. No additional restrictions. No warranties.
+https://creativecommons.org/licenses/by-sa/4.0/
+本中文数据文件按 CC BY-SA 4.0 提供。分享或改编请保留署名、修改说明与许可。以上许可针对数据文件。
+
+Upstream notice preserved for complete-hsk-vocabulary (https://github.com/drkameleon/complete-hsk-vocabulary):
+MIT License
+
+Copyright (c) 2026 Yanis Zafirópulos
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+WordMinute 1.9 · 2026-12-14
+補譯、解說及用例部分經機器輔助與編修，尚未逐題完成母語教師審校。
+部分離線譯稿使用 HY-MT1.5-1.8B 輔助製作，應用程式不含模型。
+https://huggingface.co/tencent/HY-MT1.5-1.8B

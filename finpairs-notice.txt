@@ -1,0 +1,7 @@
+Fin · 42 组易混词
+例句、释义、解析为本项目新编学习内容。组别按两个词中较高的词表等级归类。句子本身没有逐词限级。7 代表 7–9 合并档。不是考试真题。
+The level and reading fields in finpairs.json were selected and regrouped from WordMinute zh.json, adapted from Yujay's hsk3-vocabulary v2026.11.7. See bundled zh-notice.txt for complete upstream attribution and changes.
+https://github.com/itsyujay/hsk3-vocabulary/tree/v2026.11.7
+https://creativecommons.org/licenses/by/4.0/
+This adapted data file is provided under CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
