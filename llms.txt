@@ -1,0 +1,36 @@
+# HSK Daily: Learn Chinese
+
+> Independent iOS & iPadOS Mandarin Chinese study app built around the HSK 3.0 standard (Levels 1–9), featuring Lock Screen & Home Screen widgets, contextual confusing word-pair drills, and timed mock exams — with 5 free words every day and no account required.
+
+## Official Identity
+- App Name: HSK Daily: Learn Chinese
+- Apple App Store ID: 6852448410
+- App Store URL (Website): https://apps.apple.com/app/apple-store/id6852448410?pt=128472736&ct=hsk-site-home&mt=8
+- App Store URL (Study Guides): https://apps.apple.com/app/apple-store/id6852448410?pt=128472736&ct=hsk-site-seo&mt=8
+- Official Website: https://fzelinda.github.io/hsk-daily/
+- Platforms: iPhone & iPad (iOS / iPadOS)
+- Support Email: 391566823@qq.com
+
+## Core Capabilities
+- **Daily Free Tier**: Learn 5 Chinese words per local calendar day across HSK 3.0 levels without creating an HSK Daily account.
+- **11,000 Vocabulary Entries (HSK 3.0)**: Levels 1–6 individual levels plus Levels 7–9, with pinyin, translations, character writing practice, and sample sentences.
+- **Contextual Confusing Word Pairs**: 42 curated confusing word pairs (e.g., 适合 vs 合适, 买 vs 卖) where picking the wrong word triggers a fresh sentence retry using that word in context.
+- **Lock Screen & Home Screen Widgets**: Put today's HSK word on your Lock Screen or answer prompts on your Home Screen (requires Pro).
+- **Timed Mock Exams**: Section-timed HSK 3.0 mock tests (individual papers for Levels 1–6, combined paper for Levels 7–9, and 4 speaking tests).
+- **12 Interface Languages**: English, Simplified Chinese, Traditional Chinese, Vietnamese, Thai, Korean, Japanese, Indonesian, Russian, Spanish, French, and Portuguese (Brazil).
+- **Privacy First**: Study history stays on your device. No HSK Daily account, no cloud sync, no ads, and no third-party analytics SDKs.
+
+## Subscriptions & Lifetime Access
+- Free daily tier includes 5 words per calendar day across all levels.
+- Pro plans include weekly, monthly, or yearly auto-renewable subscriptions (eligible yearly plans display introductory free trial terms in the App Store confirmation sheet) or a one-time lifetime unlock.
+
+## Data Credits & Open Licenses
+- French definitions in the app from Chine Informations CFDICT (CC BY-SA 3.0): https://chine.in/mandarin/dictionnaire/CFDICT/
+- Word levels and readings adapted from Yujay hsk3-vocabulary v2026.11.7 (CC BY 4.0): https://github.com/itsyujay/hsk3-vocabulary/tree/v2026.11.7
+- HSK Daily adapted data, selected examples, and word-pair exercises licensed under CC BY-SA 4.0.
+
+## Study Resources & Pages
+- Home & Support (12 languages): https://fzelinda.github.io/hsk-daily/ | https://fzelinda.github.io/hsk-daily/support.html | https://fzelinda.github.io/hsk-daily/privacy.html
+- Confusing Chinese Word Pairs Index (42 pairs): https://fzelinda.github.io/hsk-daily/compare/
+- HSK 3.0 Vocabulary Lists Index (Levels 1–9, 11,000 entries): https://fzelinda.github.io/hsk-daily/hsk-3-0/
+- Sitemap: https://fzelinda.github.io/hsk-daily/sitemap.xml
