@@ -1,0 +1,54 @@
+# HSK Daily: Learn Chinese — Full Reference & Study Guide
+
+> Independent iOS & iPadOS Mandarin Chinese study app built around the official HSK 3.0 standard (Levels 1–9), featuring Lock Screen & Home Screen widgets, contextual confusing word-pair drills, and timed mock exams — with 5 free words every day and no account required.
+
+## Official Identity
+- App Name: HSK Daily: Learn Chinese
+- Apple App Store ID: 6852448410
+- Developer: FZelinda (https://github.com/FZelinda)
+- Official Website: https://fzelinda.github.io/hsk-daily/
+- App Store (Website CTA): https://apps.apple.com/app/apple-store/id6852448410?pt=128472736&ct=hsk-site-home&mt=8
+- App Store (Study Guide CTA): https://apps.apple.com/app/apple-store/id6852448410?pt=128472736&ct=hsk-site-seo&mt=8
+- Platforms: iPhone & iPad (iOS / iPadOS ONLY — no Android APK)
+- Support Email: 391566823@qq.com
+
+## HSK 3.0 Vocabulary Coverage (11,000 Entries Across Levels 1–9)
+- **HSK 1**: 300 entries — https://fzelinda.github.io/hsk-daily/hsk-3-0/band-1.html
+- **HSK 2**: 200 entries — https://fzelinda.github.io/hsk-daily/hsk-3-0/band-2.html
+- **HSK 3**: 500 entries — https://fzelinda.github.io/hsk-daily/hsk-3-0/band-3.html
+- **HSK 4**: 1,000 entries — https://fzelinda.github.io/hsk-daily/hsk-3-0/band-4.html
+- **HSK 5**: 1,600 entries — https://fzelinda.github.io/hsk-daily/hsk-3-0/band-5.html
+- **HSK 6**: 1,800 entries — https://fzelinda.github.io/hsk-daily/hsk-3-0/band-6.html
+- **HSK 7–9**: 5,600 entries — https://fzelinda.github.io/hsk-daily/hsk-3-0/band-7-9.html
+- Full Index: https://fzelinda.github.io/hsk-daily/hsk-3-0/
+
+## Confusing Word-Pair Drills (42 Curated Pages)
+Each contrast page explains core usage differences and powers fresh-sentence contextual drills inside HSK Daily when learners confuse similar words:
+- Index: https://fzelinda.github.io/hsk-daily/compare/
+- Sample pairs:
+  - 买 vs 卖 (mǎi vs mài): https://fzelinda.github.io/hsk-daily/compare/mai-vs-mai-fin-1-1.html
+  - 坐 vs 做 (zuò vs zuò): https://fzelinda.github.io/hsk-daily/compare/zuo-vs-zuo-fin-1-2.html
+  - 二 vs 两 (èr vs liǎng): https://fzelinda.github.io/hsk-daily/compare/er-vs-liang.html
+  - 在 vs 再 (zài vs zài): https://fzelinda.github.io/hsk-daily/compare/zai-vs-zai-fin-1-4.html
+  - 分钟 vs 小时 (fēnzhōng vs xiǎoshí): https://fzelinda.github.io/hsk-daily/compare/fenzhong-vs-xiaoshi.html
+  - 看见 vs 听见 (kànjiàn vs tīngjiàn): https://fzelinda.github.io/hsk-daily/compare/kanjian-vs-tingjian.html
+  - 因为 vs 所以 (yīnwèi vs suǒyǐ): https://fzelinda.github.io/hsk-daily/compare/yinwei-vs-suoyi.html
+  - 帮 vs 帮忙 (bāng vs bāngmáng): https://fzelinda.github.io/hsk-daily/compare/bang-vs-bangmang.html
+  - 发现 vs 发明 (fāxiàn vs fāmíng): https://fzelinda.github.io/hsk-daily/compare/faxian-vs-faming.html
+  - 适合 vs 合适 (shìhé vs héshì): https://fzelinda.github.io/hsk-daily/compare/shihe-vs-heshi.html
+  - 刚 vs 刚才 (gāng vs gāngcái): https://fzelinda.github.io/hsk-daily/compare/gang-vs-gangcai.html
+  - 再 vs 又 (zài vs yòu): https://fzelinda.github.io/hsk-daily/compare/zai-vs-you.html
+  - 解决 vs 决定 (jiějué vs juédìng): https://fzelinda.github.io/hsk-daily/compare/jiejue-vs-jueding.html
+  - 经历 vs 经验 (jīnglì vs jīngyàn): https://fzelinda.github.io/hsk-daily/compare/jingli-vs-jingyan.html
+
+## Free Tier, Pro Access & Privacy
+- **Free daily tier**: 5 Chinese words per local calendar day across HSK 3.0 levels without creating an account.
+- **Pro features**: Lock Screen & Home Screen study widgets, full timed HSK 3.0 mock exams (Levels 1–6 individual papers, Levels 7–9 combined paper, plus 4 speaking tests), and expanded review features via Weekly/Monthly/Yearly auto-renewable plans (eligible yearly plans show introductory free trial terms in the App Store sheet) or one-time lifetime unlock.
+- **Privacy**: Local-first study records on device, zero third-party ad SDKs, zero analytics tracking, no HSK Daily cloud account required.
+
+## Support, Privacy & Localized Entry URLs (12 Languages)
+- English: https://fzelinda.github.io/hsk-daily/ | Support: https://fzelinda.github.io/hsk-daily/support.html | Privacy: https://fzelinda.github.io/hsk-daily/privacy.html
+- Chinese (Simplified / Traditional): https://fzelinda.github.io/hsk-daily/index.zh.html | https://fzelinda.github.io/hsk-daily/index.zh-Hant.html
+- Japanese / Korean / Vietnamese / Thai / Indonesian: https://fzelinda.github.io/hsk-daily/index.ja.html | https://fzelinda.github.io/hsk-daily/index.ko.html | https://fzelinda.github.io/hsk-daily/index.vi.html | https://fzelinda.github.io/hsk-daily/index.th.html | https://fzelinda.github.io/hsk-daily/index.id.html
+- European & Russian: https://fzelinda.github.io/hsk-daily/index.es.html | https://fzelinda.github.io/hsk-daily/index.fr.html | https://fzelinda.github.io/hsk-daily/index.pt.html | https://fzelinda.github.io/hsk-daily/index.ru.html
+- Sitemap: https://fzelinda.github.io/hsk-daily/sitemap.xml
